@@ -1,5 +1,6 @@
-Welcome to the gayathri-my-portfolio wiki!
+# Welcome to the page!
 # Overview
+This page is created for those who want to learn the Basics of Markdown
 ## Contents
 | col1 | col2| col3 |
 --- | --- | ---
